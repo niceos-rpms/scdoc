@@ -1,0 +1,96 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:scdoc:scdoc:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "gcc",
+      "make",
+      "sed"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/scdoc@1.11.3-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "4afd1db2082546d00c867211a59da955c08ddeb051076d42d693689b47b7796f",
+  "metadata_format": 2,
+  "package_dir": "scdoc",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/scdoc.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "scdoc-1.11.3.tar.gz",
+        "gost12": "152173a6cc26ee25983d5539b95e062027d951a74ca216dff4d93e5e732e78b4",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "scdoc-1.11.3.tar.gz",
+        "remote_url": "https://git.sr.ht/~sircmpwn/scdoc/archive/1.11.3.tar.gz#/scdoc-1.11.3.tar.gz",
+        "sha256": "4c5c6136540384e5455b250f768e7ca11b03fdba1a8efc2341ee0f1111e57612",
+        "size": 12768,
+        "token": "https://git.sr.ht/~sircmpwn/scdoc/archive/1.11.3.tar.gz#/scdoc-1.11.3.tar.gz",
+        "wanted": "scdoc-1.11.3.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.11.3-1",
+    "gost12": "d3705ef81df9175b6814c4925f474f44339fda8a9fd76df12894fdd5323b28c4",
+    "license": "MIT",
+    "name_tag": "scdoc",
+    "preprocessed_sha256": "8c315e6ab1ced5438f7bfc5b1a74f21ca32eb12ff8fbef427541c1da967251c9",
+    "release": "1",
+    "sha256": "963cb19df4d30f49663a6b52a9ec0451a46de31874006fb4cc1dd40200ed04ba",
+    "summary": "Tool for generating roff manual pages",
+    "url": "https://git.sr.ht/~sircmpwn/scdoc",
+    "version": "1.11.3"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "git.sr.ht"
+    ]
+  }
+}

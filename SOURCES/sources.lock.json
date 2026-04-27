@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "scdoc-1.11.3.tar.gz",
+      "gost12": "152173a6cc26ee25983d5539b95e062027d951a74ca216dff4d93e5e732e78b4",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "scdoc-1.11.3.tar.gz",
+      "remote_url": "https://git.sr.ht/~sircmpwn/scdoc/archive/1.11.3.tar.gz#/scdoc-1.11.3.tar.gz",
+      "sha256": "4c5c6136540384e5455b250f768e7ca11b03fdba1a8efc2341ee0f1111e57612",
+      "size": 12768,
+      "token": "https://git.sr.ht/~sircmpwn/scdoc/archive/1.11.3.tar.gz#/scdoc-1.11.3.tar.gz",
+      "wanted": "scdoc-1.11.3.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "scdoc",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.11.3-1",
+    "name": "scdoc",
+    "release": "1",
+    "version": "1.11.3"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "scdoc.spec",
+    "gost12": "d3705ef81df9175b6814c4925f474f44339fda8a9fd76df12894fdd5323b28c4",
+    "preprocessed_sha256": "8c315e6ab1ced5438f7bfc5b1a74f21ca32eb12ff8fbef427541c1da967251c9",
+    "sha256": "963cb19df4d30f49663a6b52a9ec0451a46de31874006fb4cc1dd40200ed04ba"
+  }
+}

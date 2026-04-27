@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://git.sr.ht/~sircmpwn/scdoc"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "scdoc",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "scdoc"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.11.3-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "963cb19df4d30f49663a6b52a9ec0451a46de31874006fb4cc1dd40200ed04ba"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "4afd1db2082546d00c867211a59da955c08ddeb051076d42d693689b47b7796f"
+        }
+      ],
+      "purl": "pkg:rpm/scdoc@1.11.3-1",
+      "type": "library",
+      "version": "1.11.3-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4c5c6136540384e5455b250f768e7ca11b03fdba1a8efc2341ee0f1111e57612"
+        }
+      ],
+      "name": "scdoc-1.11.3.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://git.sr.ht/~sircmpwn/scdoc/archive/1.11.3.tar.gz#/scdoc-1.11.3.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "scdoc-1.11.3.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://git.sr.ht/~sircmpwn/scdoc"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "scdoc",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "scdoc"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.11.3-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "963cb19df4d30f49663a6b52a9ec0451a46de31874006fb4cc1dd40200ed04ba"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "4afd1db2082546d00c867211a59da955c08ddeb051076d42d693689b47b7796f"
+        }
+      ],
+      "purl": "pkg:rpm/scdoc@1.11.3-1",
+      "type": "library",
+      "version": "1.11.3-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
